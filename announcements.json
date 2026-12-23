@@ -1,7 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:48:03+09:00",
+  "generatedAt": "2026-12-24T07:55:00+09:00",
   "items": [
+    {
+      "id": "2026-12-24-intermediate-evaluation-improvements",
+      "publishedAt": "2026-12-24T07:55:00+09:00",
+      "category": "backend_update",
+      "priority": "normal",
+      "title": "中級モードの採点精度を改善しました",
+      "body": "・四麻中級で、七対子と通常の面子手の両方を狙える手の評価精度を改善しました。\n・四麻中級で、同じ牌を4枚持っている場合や暗カン後の待ち・受け入れ判定、テンパイからの手変わり評価を見直しました。\n・三麻中級で、同じ手牌なのに最後に引いた牌の違いで評価が揺れることがある不具合を修正しました。\n・小四喜など一部の役判定や終盤の期待値計算も整えています。アプリの更新は不要です。",
+      "minAppVersion": "2.0.0",
+      "maxAppVersion": null,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "highlightUntil": "2027-01-07T23:59:59+09:00",
+      "autoOpen": false,
+      "url": null
+    },
+    {
+      "id": "2026-12-23-v400-update",
+      "publishedAt": "2026-12-23T00:08:00+09:00",
+      "category": "app_update",
+      "priority": "normal",
+      "title": "4.0.0 四麻に「上級」を追加しました",
+      "body": "チーして手を進めるか、見送って門前で進めるか。上級では、鳴くかどうかも、鳴いた後に何を切るかも自分で選べます。\n\n局が終わったら、気になる場面で自分が選んだ手とほかの候補の期待値を比べてみてください。復習では、そのときの手牌と河でもう一度考えられます。\n\nホームで「四麻」→「上級」を選び、「開始」を押すと練習できます。",
+      "minAppVersion": "4.0.0",
+      "maxAppVersion": null,
+      "platforms": [
+        "ios"
+      ],
+      "highlightUntil": "2027-01-06T23:59:59+09:00",
+      "autoOpen": false,
+      "homeBanner": {
+        "title": "4.0.0 四麻「上級」を追加しました"
+      },
+      "url": null
+    },
     {
       "id": "2026-12-10-v321-update",
       "publishedAt": "2026-12-10T21:02:00+09:00",
@@ -198,10 +234,7 @@
       ],
       "highlightUntil": "2026-11-25T23:59:59+09:00",
       "autoOpen": false,
-      "url": null,
-      "homeBanner": {
-        "title": "v3.1.5 復習カードと「今日の一打」を改善"
-      }
+      "url": null
     },
     {
       "id": "2026-11-04-v314-update",
