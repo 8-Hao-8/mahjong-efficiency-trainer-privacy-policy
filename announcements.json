@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T23:12:03+09:00",
+  "generatedAt": "2026-12-23T19:48:03+09:00",
   "items": [
     {
       "id": "2026-12-10-v321-update",
@@ -440,7 +440,7 @@
         "ios"
       ],
       "highlightUntil": "2026-09-12T23:59:59+09:00",
-      "autoOpen": true,
+      "autoOpen": false,
       "url": null
     },
     {
@@ -504,7 +504,7 @@
         "ios"
       ],
       "highlightUntil": "2026-09-09T23:59:59+09:00",
-      "autoOpen": true,
+      "autoOpen": false,
       "url": null,
       "homeBanner": {
         "title": "「今日の一打」の問題募集中"
