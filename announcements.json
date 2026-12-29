@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T07:55:00+09:00",
+  "generatedAt": "2026-12-30T07:59:38+09:00",
   "items": [
+    {
+      "id": "2026-12-30-intermediate-advanced-evaluation",
+      "publishedAt": "2026-12-30T07:59:38+09:00",
+      "category": "backend_update",
+      "priority": "normal",
+      "title": "中級の打牌評価と上級の採点速度を改善しました",
+      "body": "・四麻中級で、テンパイを取るか、一向聴に戻して受け入れを広げたり高打点を狙ったりするかを比較する際の期待値計算を見直しました。\n・残りの牌の枚数や手変わりの評価をより正確にし、一部の局面で推奨牌や期待値が変わります。\n・四麻上級では、採点精度を維持したまま計算速度を改善しました。\n\nすでに反映されています。アプリの更新は不要です。",
+      "minAppVersion": "4.0.0",
+      "maxAppVersion": null,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "highlightUntil": "2027-01-13T23:59:59+09:00",
+      "autoOpen": false,
+      "url": null
+    },
     {
       "id": "2026-12-24-intermediate-evaluation-improvements",
       "publishedAt": "2026-12-24T07:55:00+09:00",
