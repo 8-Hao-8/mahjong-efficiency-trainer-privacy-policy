@@ -1,7 +1,45 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T07:59:38+09:00",
+  "generatedAt": "2026-12-30T13:11:43+09:00",
   "items": [
+    {
+      "id": "2026-12-30-oshihiki-android-release",
+      "publishedAt": "2026-12-30T13:11:43+09:00",
+      "category": "notice",
+      "priority": "normal",
+      "title": "姉妹アプリ「ツモって押し引き」のAndroid版を公開しました",
+      "body": "いつも「ツモって何切る」をご利用いただき、ありがとうございます。\n\n麻雀の守備と押し引きを練習できる姉妹アプリ「ツモって押し引き」のAndroid版を公開しました。\n\n初級では、相手がリーチした場面で、手牌と捨て牌を見ながら押すか降りるかを判断します。中級では、二軒リーチや、相手が鳴いている場面にも挑戦できます。\n\n「詳細を見る」からGoogle Playでダウンロードできます。",
+      "minAppVersion": "4.0.0",
+      "maxAppVersion": null,
+      "platforms": [
+        "android"
+      ],
+      "highlightUntil": null,
+      "autoOpen": false,
+      "homeBanner": {
+        "title": "姉妹アプリ「ツモって押し引き」配信開始"
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.nittadaiki.mahjongdefensetrainer&hl=ja&gl=JP"
+    },
+    {
+      "id": "2026-12-30-community-candidates-android",
+      "publishedAt": "2026-12-30T13:11:42+09:00",
+      "category": "notice",
+      "priority": "normal",
+      "title": "「今日の一打」の問題を募集しています",
+      "body": "練習や復習で「ここで何を切るか、ほかの人にも聞いてみたい」と思った局面があれば、ぜひ「今日の一打」にお寄せください。\n\n局が終わった後の振り返りや復習の結果画面で「その他」を開き、「『今日の一打』の問題候補として送る」を選ぶと、送信内容を確認できます。",
+      "minAppVersion": "4.0.0",
+      "maxAppVersion": null,
+      "platforms": [
+        "android"
+      ],
+      "highlightUntil": null,
+      "autoOpen": false,
+      "homeBanner": {
+        "title": "「今日の一打」の問題募集中"
+      },
+      "url": null
+    },
     {
       "id": "2026-12-30-intermediate-advanced-evaluation",
       "publishedAt": "2026-12-30T07:59:38+09:00",
@@ -46,7 +84,8 @@
       "minAppVersion": "4.0.0",
       "maxAppVersion": null,
       "platforms": [
-        "ios"
+        "ios",
+        "android"
       ],
       "highlightUntil": "2027-01-06T23:59:59+09:00",
       "autoOpen": false,
